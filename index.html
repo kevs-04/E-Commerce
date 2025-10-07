@@ -1,0 +1,268 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="index.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">Shopio</div>
+      <div class="search-bar">
+        <input type="text" placeholder="Search products & brands" />
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+      <div class="header-links">
+        <button class="login-btn">Login</button>
+      </div>
+    </header>
+
+    <!--Hero Section-->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Surface Studio</h1>
+        <p>
+          Lorem Ipsum is simply dummy text of the printing and typesetting
+          industry. Lorem Ipsum has been the industry's standard dummy text ever
+          since the 1500s.
+        </p>
+        <button>Buy Now</button>
+      </div>
+
+      <!--Arrows-->
+      <div class="arrow left"><i class="fa-solid fa-arrow-left"></i></div>
+      <div class="arrow right"><i class="fa-solid fa-arrow-right"></i></div>
+    </section>
+
+    <!--Popular Products-->
+    <section class="products">
+      <h2>Popular products</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="image/image2.jpg" alt="lenovo" />
+          <h3>Lenovo</h3>
+          <p>Core i5 • 8 GB • 512GB SSD</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="price"><i class="fa-solid fa-peso-sign">50,000</i></span>
+        </div>
+
+        <div class="product-card">
+          <img src="image/image3.jpg" alt="Asus" />
+          <h3>Acer</h3>
+          <p>Pentium Quad Core • 4 GB • 500GB HDD</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="price"><i class="fa-solid fa-peso-sign">30,000</i></span>
+        </div>
+
+        <div class="product-card">
+          <img src="image/image4.jpg" />
+          <h3>Mac book</h3>
+          <p>Core i5 • 8 GB • 512GB SSD</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="price"><i class="fa-solid fa-peso-sign">80,000</i></span>
+        </div>
+
+        <div class="product-card">
+          <img src="image/image5.jpg" />
+          <h3>Asus</h3>
+          <p>Dual Core • 4 GB • 500GB HDD</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="price"><i class="fa-solid fa-peso-sign">25,000</i></span>
+        </div>
+      </div>
+    </section>
+
+    <!--Featured Product-->
+    <section class="products">
+      <h2>Featured Product</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="image/image6.jpg" />
+          <h3>Casio</h3>
+          <p>Water proof and automatic</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="pricce"><i class="fa-solid fa-peso-sign">5,000</i></span>
+        </div>
+
+        <div class="product-card">
+          <img src="image/image7.jpg" />
+          <h3>Converse</h3>
+          <p>Highcut and also the color way is green</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="price"><i class="fa-solid fa-peso-sign">3,000</i></span>
+        </div>
+
+        <div class="product-card">
+          <img src="image/image8.jpg" />
+          <h3>Sofa Set</h3>
+          <p>Smooth and Quality</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="price"><i class="fa-solid fa-peso-sign">10,000</i></span>
+        </div>
+
+        <div class="product-card">
+          <img src="image/image9.jpg" />
+          <h3>Samsung Tablet</h3>
+          <p>256 GB and 16 GB RAM</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="price"><i class="fa-solid fa-peso-sign">15,000</i></span>
+        </div>
+      </div>
+    </section>
+
+    <!---Deals Producy-->
+    <section class="deals">
+      <div class="deals-layout">
+        <!-- LEFT SIDE -->
+        <div class="deals-header">
+          <h2>Deals of the Day</h2>
+          <div class="timer" id="timer">9 : 32 : 29</div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="deals-carousel">
+          <button class="arrow left">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <div class="deals-container">
+            <div class="deal-card">
+              <img src="image/image6.jpg" alt="Casio" />
+              <h3>Casio</h3>
+              <p>water proof and automatic</p>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <span class="price">5,000</span>
+            </div>
+
+            <div class="deal-card">
+              <img src="image/image3.jpg" alt="Acer" />
+              <h3>Acer</h3>
+              <p>Pentium Quad Core • 4 GB • 500GB HDD</p>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <span class="price">30,000</span>
+            </div>
+
+            <div class="deal-card">
+              <img src="image/image7.jpg" alt="Converse" />
+              <h3>Converse</h3>
+              <p>Highcut and also the color way is green</p>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <span class="price">3,000</span>
+            </div>
+          </div>
+          <button class="arrow right">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h2 class="footer-logo">Shopio</h2>
+          <p>
+            Shopio is a platform for creating online stores. With Shopio,
+            businesses can set up websites to sell their products, accept
+            payments online, and easily manage orders. It's an example of
+            business technology used in e-commerce to make online selling easier
+            and more efficient.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h3>Policy Info</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Sale</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Copyright Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Business</h3>
+          <ul>
+            <li><a href="#">Sell on Shopio</a></li>
+            <li><a href="#">Advertise on Shopio</a></li>
+            <li><a href="#">Media Enquiries</a></li>
+            <li><a href="#">Deal of the Day</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>SUBSCRIBE</h3>
+          <form class="subscribe-form">
+            <input type="email" placeholder="Your email address" required />
+            <button type="submit">Submit</button>
+          </form>
+          <p>
+            Lorem ipsum is simply dummy text of the printing and typesetting
+            industry.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
